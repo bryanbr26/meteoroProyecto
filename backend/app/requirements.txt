@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+astropy
+requests
+python-dotenv
+scikit-learn
